@@ -1,0 +1,5 @@
+{
+  "name": "Deep Photo Editor",
+  "description": "An AI-powered photo editing application that leverages the Gemini API to perform complex image manipulations based on text prompts. It features a modern, minimalist interface designed for an intuitive user experience.",
+  "requestFramePermissions": []
+}

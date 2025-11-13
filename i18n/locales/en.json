@@ -1,0 +1,113 @@
+
+{
+  "header": {
+    "title": "Deep Photo Editor",
+    "login": "Login",
+    "signup": "Sign Up",
+    "signout": "Sign Out"
+  },
+  "footer": {
+    "powered_by": "Powered by AI. Create with imagination."
+  },
+  "modeToggle": {
+    "editor": "Photo Editor",
+    "generator": "Image Generator",
+    "community": "Community"
+  },
+  "uploader": {
+    "dropzone_title": "Drag & Drop your image(s) here",
+    "dropzone_subtitle": "or click to browse",
+    "dropzone_supports": "Supports: PNG, JPG, WEBP",
+    "try_examples": "Or try one of these examples",
+    "loading_example": "Loading example image..."
+  },
+  "editor": {
+    "original": "Original",
+    "edited": "Edited",
+    "image_counter": "Image {{currentIndex}} of {{imageCount}}",
+    "prompt_placeholder": "Describe your edit, e.g., 'Make the sky a vibrant sunset'",
+    "suggestions": "Suggestions",
+    "my_prompts": "My Prompts",
+    "see_more_ideas": "See more ideas",
+    "no_saved_prompts": "You haven't saved any prompts yet. Type a prompt and click the star icon to save it.",
+    "fine_tune": "Fine-tune Adjustments",
+    "reset_adjustments": "Reset Adjustments",
+    "brightness": "Brightness",
+    "contrast": "Contrast",
+    "saturation": "Saturation",
+    "generate": "Generate",
+    "generate_for_all": "Generate for All",
+    "start_over": "Start Over",
+    "enhance": "Enhance",
+    "download_all": "All",
+    "error_no_prompt": "Please provide a prompt.",
+    "generating": "Generating...",
+    "edit_placeholder": "Your edit will appear here",
+    "tools": {
+      "crop": "Crop",
+      "clarity": "Clarity",
+      "style": "Style",
+      "remove_bg": "Remove BG",
+      "retouch": "Retouch",
+      "expand": "Expand"
+    },
+    "styles": {
+      "artistic": "Artistic Styles",
+      "filters": "Filters",
+      "van_gogh": "Van Gogh",
+      "anime": "Anime",
+      "cartoon": "Cartoon",
+      "vintage": "Vintage",
+      "bw": "B&W",
+      "lomo": "Lomo"
+    }
+  },
+  "generator": {
+    "prompt_placeholder": "Describe the image you want to create, e.g., 'A majestic lion wearing a crown, cinematic lighting'",
+    "aspect_ratio": "Aspect Ratio",
+    "generate": "Generate Image",
+    "generating": "Generating your vision...",
+    "placeholder": "Your generated image will appear here",
+    "error_no_prompt": "Please enter a prompt to generate an image."
+  },
+  "community": {
+    "title": "Inspiration Gallery",
+    "subtitle": "Discover what's possible and start creating from our community's best edits.",
+    "by_author": "by {{author}}",
+    "try_this_edit": "Try this Edit"
+  },
+  "cropModal": {
+    "title": "Crop & Resize",
+    "aspect_ratio": "Aspect Ratio:",
+    "free": "Free",
+    "cancel": "Cancel",
+    "apply": "Apply",
+    "applying": "Applying..."
+  },
+  "authModal": {
+    "login_title": "Welcome Back",
+    "login_subtitle": "Sign in to access your projects and premium tools.",
+    "signup_title": "Create an Account",
+    "signup_subtitle": "Join to unlock premium tools and save your work.",
+    "email": "Email",
+    "password": "Password",
+    "login_button": "Login",
+    "signup_button": "Create Account",
+    "google_button": "Continue with Google",
+    "switch_to_signup": "Don't have an account? Sign Up",
+    "switch_to_login": "Already have an account? Login",
+    "separator": "OR"
+  },
+  "common": {
+    "download": "Download"
+  },
+  "aria": {
+    "previous_image": "Previous image",
+    "next_image": "Next image",
+    "save_prompt": "Save prompt",
+    "undo": "Undo",
+    "redo": "Redo",
+    "auto_enhance": "Auto Enhance",
+    "download_all": "Download all edited images"
+  }
+}

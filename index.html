@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Deep Photo Editor</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              border: 'hsl(var(--border))',
+              input: 'hsl(var(--input))',
+              ring: 'hsl(var(--ring))',
+              background: 'hsl(var(--background))',
+              foreground: 'hsl(var(--foreground))',
+              primary: {
+                DEFAULT: 'hsl(var(--primary))',
+                foreground: 'hsl(var(--primary-foreground))',
+              },
+              secondary: {
+                DEFAULT: 'hsl(var(--secondary))',
+                foreground: 'hsl(var(--secondary-foreground))',
+              },
+              muted: {
+                DEFAULT: 'hsl(var(--muted))',
+                foreground: 'hsl(var(--muted-foreground))',
+              },
+              accent: {
+                DEFAULT: 'hsl(var(--accent))',
+                foreground: 'hsl(var(--accent-foreground))',
+              },
+              card: {
+                DEFAULT: 'hsl(var(--card))',
+                foreground: 'hsl(var(--card-foreground))',
+              },
+            },
+            fontFamily: {
+              sans: ['Poppins', 'sans-serif'],
+            },
+            borderRadius: {
+              lg: `var(--radius)`,
+              md: `calc(var(--radius) - 2px)`,
+              sm: 'calc(var(--radius) - 4px)',
+            },
+          },
+        },
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/react-image-crop/dist/ReactCrop.css" />
+    <style>
+      :root {
+        --radius: 0.75rem;
+
+        /* Accent Themes (User selectable) */
+        --accent-blue: 217 91% 60%;
+        --accent-green: 142 71% 45%;
+        --accent-purple: 262 84% 59%;
+        --accent-orange: 25 95% 53%;
+
+        /* Mode Themes (App state driven) */
+        --primary-edit: 217 91% 60%;
+        --primary-generate: 262 84% 59%;
+        --primary-community: 142 71% 45%;
+      }
+      
+      .theme-blue { --ring-base: var(--accent-blue); }
+      .theme-green { --ring-base: var(--accent-green); }
+      .theme-purple { --ring-base: var(--accent-purple); }
+      .theme-orange { --ring-base: var(--accent-orange); }
+      
+      .mode-edit { --primary: var(--primary-edit); }
+      .mode-generate { --primary: var(--primary-generate); }
+      .mode-community { --primary: var(--primary-community); }
+
+
+      /* Base Background Theme */
+      :root, .bg-theme-zinc {
+        --light-background: 0 0% 100%;
+        --light-foreground: 222.2 84% 4.9%;
+        --light-card: 0 0% 100%;
+        --light-border: 214.3 31.8% 91.4%;
+        --light-muted-foreground: 215.4 16.3% 46.9%;
+
+        --dark-background: 222.2 84% 4.9%;
+        --dark-foreground: 210 40% 98%;
+        --dark-card: 222.2 84% 4.9%;
+        --dark-border: 217.2 32.6% 17.5%;
+        --dark-muted-foreground: 215 20.2% 65.1%;
+      }
+
+      /* Slate Background Theme */
+      .bg-theme-slate {
+        --light-background: 220 13% 99%;
+        --light-foreground: 222 47% 11%;
+        --light-card: 220 13% 100%;
+        --light-border: 215 20% 86%;
+        --light-muted-foreground: 215 16% 47%;
+
+        --dark-background: 222 47% 11%;
+        --dark-foreground: 213 31% 91%;
+        --dark-card: 222 47% 11%;
+        --dark-border: 217 32% 27%;
+        --dark-muted-foreground: 215 20% 65%;
+      }
+      
+      /* Stone Background Theme */
+      .bg-theme-stone {
+        --light-background: 40 5% 96%;
+        --light-foreground: 20 15% 9%;
+        --light-card: 40 5% 100%;
+        --light-border: 30 5% 88%;
+        --light-muted-foreground: 25 5% 45%;
+
+        --dark-background: 20 15% 9%;
+        --dark-foreground: 20 5% 95%;
+        --dark-card: 20 15% 9%;
+        --dark-border: 20 5% 18%;
+        --dark-muted-foreground: 24 5% 65%;
+      }
+
+      .light {
+        --background: var(--light-background);
+        --foreground: var(--light-foreground);
+        --card: var(--light-card);
+        --card-foreground: var(--light-foreground);
+        --primary-foreground: 210 40% 98%;
+        --secondary: 210 40% 96.1%;
+        --secondary-foreground: 222.2 47.4% 11.2%;
+        --muted: 210 40% 96.1%;
+        --muted-foreground: var(--light-muted-foreground);
+        --accent: 210 40% 96.1%;
+        --accent-foreground: 222.2 47.4% 11.2%;
+        --border: var(--light-border);
+        --input: var(--light-border);
+        --ring: var(--ring-base);
+      }
+
+      .dark {
+        --background: var(--dark-background);
+        --foreground: var(--dark-foreground);
+        --card: var(--dark-card);
+        --card-foreground: var(--dark-foreground);
+        --primary-foreground: 210 40% 98%;
+        --secondary: 217.2 32.6% 17.5%;
+        --secondary-foreground: 210 40% 98%;
+        --muted: 217.2 32.6% 17.5%;
+        --muted-foreground: var(--dark-muted-foreground);
+        --accent: 217.2 32.6% 17.5%;
+        --accent-foreground: 210 40% 98%;
+        --border: var(--dark-border);
+        --input: var(--dark-border);
+        --ring: var(--ring-base);
+      }
+
+      /* High-visibility focus ring for accessibility */
+      *:focus-visible {
+        outline: 3px solid hsl(var(--ring)) !important;
+        outline-offset: 2px;
+        box-shadow: 0 0 0 5px hsl(var(--ring) / 0.3) !important;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.29.1",
+    "react-image-crop": "https://aistudiocdn.com/react-image-crop@^11.0.8"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

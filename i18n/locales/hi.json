@@ -1,0 +1,113 @@
+
+{
+  "header": {
+    "title": "डीप फोटो एडिटर",
+    "login": "लॉग इन करें",
+    "signup": "साइन अप करें",
+    "signout": "साइन आउट"
+  },
+  "footer": {
+    "powered_by": "एआई द्वारा संचालित। कल्पना के साथ बनाएँ।"
+  },
+  "modeToggle": {
+    "editor": "फोटो संपादक",
+    "generator": "छवि जनरेटर",
+    "community": "समुदाय"
+  },
+  "uploader": {
+    "dropzone_title": "अपनी छवि(यों) को यहाँ खींचें और छोड़ें",
+    "dropzone_subtitle": "या ब्राउज़ करने के लिए क्लिक करें",
+    "dropzone_supports": "समर्थन करता है: PNG, JPG, WEBP",
+    "try_examples": "या इनमें से कोई एक उदाहरण आज़माएँ",
+    "loading_example": "उदाहरण छवि लोड हो रही है..."
+  },
+  "editor": {
+    "original": "मूल",
+    "edited": "संपादित",
+    "image_counter": "छवि {{imageCount}} में से {{currentIndex}}",
+    "prompt_placeholder": "अपने संपादन का वर्णन करें, जैसे, 'आसमान को एक जीवंत सूर्यास्त बनाएं'",
+    "suggestions": "सुझाव",
+    "my_prompts": "मेरे प्रॉम्प्ट्स",
+    "see_more_ideas": "और विचार देखें",
+    "no_saved_prompts": "आपने अभी तक कोई प्रॉम्प्ट सहेजा नहीं है। प्रॉम्प्ट टाइप करें और इसे सहेजने के लिए स्टार आइकन पर क्लिक करें।",
+    "fine_tune": "फाइन-ट्यून समायोजन",
+    "reset_adjustments": "समायोजन रीसेट करें",
+    "brightness": "चमक",
+    "contrast": "कंट्रास्ट",
+    "saturation": "संतृप्ति",
+    "generate": "उत्पन्न करें",
+    "generate_for_all": "सभी के लिए उत्पन्न करें",
+    "start_over": "फिर से शुरू करें",
+    "enhance": "सुधारें",
+    "download_all": "सभी",
+    "error_no_prompt": "कृपया एक प्रॉम्प्ट प्रदान करें।",
+    "generating": "उत्पन्न हो रहा है...",
+    "edit_placeholder": "आपका संपादन यहाँ दिखाई देगा",
+    "tools": {
+      "crop": "क्रॉप",
+      "clarity": "स्पष्टता",
+      "style": "शैली",
+      "remove_bg": "बीजी हटाएँ",
+      "retouch": "सुधारें",
+      "expand": "विस्तार करें"
+    },
+    "styles": {
+      "artistic": "कलात्मक शैलियाँ",
+      "filters": "फिल्टर",
+      "van_gogh": "वैन गॉग",
+      "anime": "एनिमे",
+      "cartoon": "कार्टून",
+      "vintage": "विंटेज",
+      "bw": "बी एंड डब्ल्यू",
+      "lomo": "लोमो"
+    }
+  },
+  "generator": {
+    "prompt_placeholder": "उस छवि का वर्णन करें जिसे आप बनाना चाहते हैं, जैसे, 'एक राजसी शेर एक मुकुट पहने हुए, सिनेमाई प्रकाश'",
+    "aspect_ratio": "आस्पेक्ट रेशियो",
+    "generate": "छवि उत्पन्न करें",
+    "generating": "आपकी दृष्टि उत्पन्न हो रही है...",
+    "placeholder": "आपकी उत्पन्न छवि यहाँ दिखाई देगी",
+    "error_no_prompt": "छवि उत्पन्न करने के लिए कृपया एक प्रॉम्प्ट दर्ज करें।"
+  },
+  "community": {
+    "title": "प्रेरणा गैलरी",
+    "subtitle": "संभावनाओं की खोज करें और हमारे समुदाय के सर्वश्रेष्ठ संपादनों से बनाना शुरू करें।",
+    "by_author": "{{author}} द्वारा",
+    "try_this_edit": "इस संपादन को आज़माएँ"
+  },
+  "cropModal": {
+    "title": "क्रॉप और आकार बदलें",
+    "aspect_ratio": "आस्पेक्ट रेशियो:",
+    "free": "फ्री",
+    "cancel": "रद्द करें",
+    "apply": "लागू करें",
+    "applying": "लागू हो रहा है..."
+  },
+  "authModal": {
+    "login_title": "वापसी पर स्वागत है",
+    "login_subtitle": "अपने प्रोजेक्ट और प्रीमियम टूल तक पहुँचने के लिए साइन इन करें।",
+    "signup_title": "एक खाता बनाएं",
+    "signup_subtitle": "प्रीमियम टूल अनलॉक करने और अपना काम सहेजने के लिए शामिल हों।",
+    "email": "ईमेल",
+    "password": "पासवर्ड",
+    "login_button": "लॉग इन करें",
+    "signup_button": "खाता बनाएं",
+    "google_button": "Google के साथ जारी रखें",
+    "switch_to_signup": "खाता नहीं है? साइन अप करें",
+    "switch_to_login": "पहले से ही एक खाता है? लॉग इन करें",
+    "separator": "या"
+  },
+  "common": {
+    "download": "डाउनलोड करें"
+  },
+  "aria": {
+    "previous_image": "पिछली छवि",
+    "next_image": "अगली छवि",
+    "save_prompt": "प्रॉम्प्ट सहेजें",
+    "undo": "पूर्ववत करें",
+    "redo": "फिर से करें",
+    "auto_enhance": "ऑटो सुधारें",
+    "download_all": "सभी संपादित छवियाँ डाउनलोड करें"
+  }
+}
